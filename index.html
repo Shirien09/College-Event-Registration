@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect 2027 | Event Registration</title>
+
+  <style>
+    :root {
+      --navy: #17324d;
+      --blue: #2563a6;
+      --pale-blue: #edf5fc;
+      --text: #243342;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: #f7f9fc;
+    }
+
+    header {
+      padding: 2rem 1rem;
+      text-align: center;
+      color: var(--white);
+      background: var(--navy);
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem;
+    }
+
+    nav {
+      padding: 0.8rem 1rem;
+      text-align: center;
+      background: #10263b;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 0.25rem 0.7rem;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+    }
+
+    main {
+      width: min(100% - 2rem, 1000px);
+      margin: 2rem auto;
+    }
+
+    section {
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      border-radius: 10px;
+      background: var(--white);
+      box-shadow: 0 2px 10px #17324d12;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--navy);
+    }
+
+    .event-image {
+      display: block;
+      width: 100%;
+      max-height: 380px;
+      margin-top: 1rem;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    caption {
+      margin-bottom: 0.7rem;
+      text-align: left;
+      font-weight: bold;
+    }
+
+    th,
+    td {
+      padding: 0.75rem;
+      border: 1px solid #cbd5df;
+      text-align: left;
+    }
+
+    th {
+      color: var(--white);
+      background: var(--blue);
+    }
+
+    form {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .form-field label,
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      display: block;
+      width: 100%;
+    }
+
+    .form-field label,
+    fieldset legend {
+      margin-bottom: 0.35rem;
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 0.7rem;
+      border: 1px solid #9aaaba;
+      border-radius: 5px;
+      font: inherit;
+    }
+
+    fieldset {
+      padding: 1rem;
+      border: 1px solid #9aaaba;
+      border-radius: 5px;
+    }
+
+    fieldset label {
+      margin-right: 1rem;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 0.75rem;
+    }
+
+    button {
+      padding: 0.7rem 1.1rem;
+      border: 0;
+      border-radius: 5px;
+      color: var(--white);
+      background: var(--blue);
+      font: inherit;
+      cursor: pointer;
+    }
+
+    button[type="reset"] {
+      color: var(--navy);
+      background: var(--pale-blue);
+    }
+
+    footer {
+      padding: 1rem;
+      text-align: center;
+      color: var(--white);
+      background: var(--navy);
+    }
+
+    @media (max-width: 600px) {
+      main {
+        width: min(100% - 1rem, 1000px);
+        margin: 1rem auto;
+      }
+
+      section {
+        padding: 1rem;
+      }
+
+      table {
+        font-size: 0.9rem;
+      }
+
+      th,
+      td {
+        padding: 0.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header id="home">
+    <h1>Campus Connect 2027</h1>
+    <p>A day of learning, creativity, and connection for our college community.</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About Event</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#registration">Registration</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About the Event</h2>
+      <p>
+        Campus Connect brings students together for a day of talks, activities,
+        and opportunities to meet people from across the college.
+      </p>
+
+      <h3>Activities include</h3>
+      <ul>
+        <li>Welcome and opening session</li>
+        <li>Student project showcase</li>
+        <li>Creative workshop</li>
+        <li>Campus quiz and team activities</li>
+        <li>Closing session and prize distribution</li>
+      </ul>
+
+      <img
+        class="event-image"
+        src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1400&q=80"
+        alt="College students attending an event in a campus hall"
+      >
+    </section>
+
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+
+      <table>
+        <caption>Planned schedule for Campus Connect 2027</caption>
+        <thead>
+          <tr>
+            <th scope="col">Event Name</th>
+            <th scope="col">Date</th>
+            <th scope="col">Time</th>
+            <th scope="col">Venue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Welcome Session</td>
+            <td>20 March 2027</td>
+            <td>9:00 AM</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>Student Project Showcase</td>
+            <td>20 March 2027</td>
+            <td>10:00 AM</td>
+            <td>Exhibition Hall</td>
+          </tr>
+          <tr>
+            <td>Creative Workshop</td>
+            <td>20 March 2027</td>
+            <td>12:00 PM</td>
+            <td>Room 204</td>
+          </tr>
+          <tr>
+            <td>Closing Session</td>
+            <td>20 March 2027</td>
+            <td>2:30 PM</td>
+            <td>Main Auditorium</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="registration">
+      <h2>Register for the Event</h2>
+      <p>Complete the form to register your interest in Campus Connect 2027.</p>
+
+      <form>
+        <div class="form-field">
+          <label for="full-name">Full Name</label>
+          <input
+            type="text"
+            id="full-name"
+            name="fullName"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            autocomplete="tel"
+            placeholder="For example: 9876543210"
+            required
+          >
+        </div>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <label>
+            <input type="radio" name="gender" value="female" required>
+            Female
+          </label>
+          <label>
+            <input type="radio" name="gender" value="male">
+            Male
+          </label>
+          <label>
+            <input type="radio" name="gender" value="prefer-not-to-say">
+            Prefer not to say
+          </label>
+        </fieldset>
+
+        <div class="form-field">
+          <label for="department">Course/Department</label>
+          <select id="department" name="department" required>
+            <option value="">Choose your department</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="business">Business</option>
+            <option value="arts">Arts and Humanities</option>
+            <option value="science">Science</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="event-choice">Event Selection</label>
+          <select id="event-choice" name="eventChoice" required>
+            <option value="">Choose an activity</option>
+            <option value="project-showcase">Student Project Showcase</option>
+            <option value="creative-workshop">Creative Workshop</option>
+            <option value="campus-quiz">Campus Quiz</option>
+            <option value="all-day">All-day event</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="comments">Message or Comments</label>
+          <textarea
+            id="comments"
+            name="comments"
+            rows="4"
+            placeholder="Add any questions or comments (optional)"
+          ></textarea>
+        </div>
+
+        <div class="buttons">
+          <button type="submit">Submit Registration</button>
+          <button type="reset">Reset Form</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Campus Connect 2027 | College Event Registration</p>
+  </footer>
+</body>
+</html>
